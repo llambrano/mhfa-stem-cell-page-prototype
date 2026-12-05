@@ -25,4 +25,4 @@ Open `index.html` in a browser. It's a single self-contained file (fonts load fr
 - States that no animal cell therapy is FDA-approved yet (wording to be confirmed by Dr. Lynch / counsel)
 
 ## To confirm before launch
-Prices (`[$ PRICE]` placeholders), opening hours, Google rating, booking link, whether PRP stays, explainer script approval, hospital photos, a client review used with permission.
+Prices (`[$ PRICE]` placeholders), opening hours, Google rating, booking link, whether PRP stays, explainer script approval, hospital photos, Google review count and listing link.

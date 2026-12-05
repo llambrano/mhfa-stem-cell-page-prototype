@@ -7,7 +7,7 @@ Open `index.html` in a browser. It's a single self-contained file (fonts load fr
 ## What's in the page
 - Local, search-led headline and question-style headings; 8-question FAQ; towns served
 - Booking and call CTAs throughout, a 30-second mobility self-check, step-by-step care path, cost / insurance / CareCredit section
-- Animated explainer video section (storyboard, 6 scenes, ~90 s, no on-camera doctor)
+- Animated explainer video placeholder (~90 s, no on-camera doctor)
 - Referring-vet band
 - JSON-LD: `VeterinaryCare`, `FAQPage`, `BreadcrumbList` (add `VideoObject` once the video exists)
 

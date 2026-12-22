@@ -26,3 +26,10 @@ Open `index.html` in a browser. It's a single self-contained file (fonts load fr
 
 ## To confirm before launch
 Opening hours, Google rating, booking link, whether PRP stays, explainer video, hero photo approval (AI-generated in Higgsfield), Google review count and listing link.
+
+## Booking page (`book.html`)
+Mobility consultation request form, linked from every "Book" button. Deliberately free of "stem cell" / "PRP" wording so it can also serve as an ad-safe landing page later.
+
+**Sublogic hookup:** the form's `action` is a placeholder (`#SUBLOGIC_FORM_ENDPOINT`). In production either embed the Sublogic form in this layout, or post these field names to Sublogic: `first_name`, `last_name`, `phone`, `email`, `town_zip`, `current_client`, `pet_name`, `species`, `breed`, `pet_age`, `pet_weight`, `signs` (multi), `duration`, `referring_vet`, `notes`, `days` (multi), `time`, `contact_method`, `consent`. Suggested follow-up: tag leads "mobility-consult", alert the front desk, and send an SMS/email confirmation. Keep the consent checkbox for texting (A2P/TCPA).
+
+To confirm: "within one business day" call-back promise.

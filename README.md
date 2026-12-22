@@ -5,7 +5,7 @@ Prototype redesign of `moricheshospitalforanimals.com/services/stem-cell-therapy
 Open `index.html` in a browser. It's a single self-contained file (fonts load from Google Fonts).
 
 ## What's in the page
-- Local, search-led headline and question-style headings; 8-question FAQ; towns served
+- Local, search-led headline and question-style headings; 10-question FAQ; towns served
 - Booking and call CTAs throughout, a 30-second mobility self-check, step-by-step care path, estimate / insurance / CareCredit section (no prices on the page, per Dr. Lynch)
 - Animated explainer video placeholder (~90 s, no on-camera doctor)
 - Referring-vet band

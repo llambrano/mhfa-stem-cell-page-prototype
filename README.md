@@ -25,4 +25,4 @@ Open `index.html` in a browser. It's a single self-contained file (fonts load fr
 - States that no animal cell therapy is FDA-approved yet (wording to be confirmed by Dr. Lynch / counsel)
 
 ## To confirm before launch
-Opening hours, Google rating, booking link, whether PRP stays, explainer script approval, hospital photos, Google review count and listing link.
+Opening hours, Google rating, booking link, whether PRP stays, explainer video, hero photo approval (AI-generated in Higgsfield), Google review count and listing link.

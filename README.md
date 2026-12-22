@@ -6,7 +6,7 @@ Open `index.html` in a browser. It's a single self-contained file (fonts load fr
 
 ## What's in the page
 - Local, search-led headline and question-style headings; 8-question FAQ; towns served
-- Booking and call CTAs throughout, a 30-second mobility self-check, step-by-step care path, cost / insurance / CareCredit section
+- Booking and call CTAs throughout, a 30-second mobility self-check, step-by-step care path, estimate / insurance / CareCredit section (no prices on the page, per Dr. Lynch)
 - Animated explainer video placeholder (~90 s, no on-camera doctor)
 - Referring-vet band
 - JSON-LD: `VeterinaryCare`, `FAQPage`, `BreadcrumbList` (add `VideoObject` once the video exists)
@@ -25,4 +25,4 @@ Open `index.html` in a browser. It's a single self-contained file (fonts load fr
 - States that no animal cell therapy is FDA-approved yet (wording to be confirmed by Dr. Lynch / counsel)
 
 ## To confirm before launch
-Prices (`[$ PRICE]` placeholders), opening hours, Google rating, booking link, whether PRP stays, explainer script approval, hospital photos, Google review count and listing link.
+Opening hours, Google rating, booking link, whether PRP stays, explainer script approval, hospital photos, Google review count and listing link.

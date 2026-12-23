@@ -28,7 +28,7 @@ Open `index.html` in a browser. It's a single self-contained file (fonts load fr
 Booking link, whether PRP stays, explainer video, hero photo approval (AI-generated in Higgsfield). Rating (4.8, 148 reviews), hours and map come from the Google listing as of Dec 22, 2026; confirm the hours with the hospital.
 
 ## Booking page (`book.html`)
-Mobility consultation request form, linked from every "Book" button. Deliberately free of "stem cell" / "PRP" wording so it can also serve as an ad-safe landing page later.
+Mobility consultation request form, linked from every "Book" button. Deliberately free of "stem cell" / "PRP" wording. It is not cleared for Google Ads: it mentions regenerative care and links back to the stem cell page, and Google restricts ads for cell therapies, PRP and similar regenerative medicine.
 
 **Sublogic hookup:** the form's `action` is a placeholder (`#SUBLOGIC_FORM_ENDPOINT`). In production either embed the Sublogic form in this layout, or post these field names to Sublogic: `first_name`, `last_name`, `phone`, `email`, `town_zip`, `current_client`, `pet_name`, `species`, `breed`, `pet_age`, `pet_weight`, `signs` (multi), `duration`, `referring_vet`, `notes`, `days` (multi), `time`, `contact_method`, `consent`. Suggested follow-up: tag leads "mobility-consult", alert the front desk, and send an SMS/email confirmation. Keep the consent checkbox for texting (A2P/TCPA).
 

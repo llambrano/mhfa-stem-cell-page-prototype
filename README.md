@@ -25,7 +25,7 @@ Open `index.html` in a browser. It's a single self-contained file (fonts load fr
 - States that no animal cell therapy is FDA-approved yet (wording to be confirmed by Dr. Lynch / counsel)
 
 ## To confirm before launch
-Opening hours, Google rating, booking link, whether PRP stays, explainer video, hero photo approval (AI-generated in Higgsfield), Google review count and listing link.
+Booking link, whether PRP stays, explainer video, hero photo approval (AI-generated in Higgsfield). Rating (4.8, 148 reviews), hours and map come from the Google listing as of Dec 22, 2026; confirm the hours with the hospital.
 
 ## Booking page (`book.html`)
 Mobility consultation request form, linked from every "Book" button. Deliberately free of "stem cell" / "PRP" wording so it can also serve as an ad-safe landing page later.

@@ -22,7 +22,7 @@ Open `index.html` in a browser. It's a single self-contained file (fonts load fr
 - Vendor brand name and vendor link removed; vendor "99% improvement" study removed
 - "Compassionate use" disease list removed
 - No "regenerates cartilage", "rebuilds" or "cures" language; results-vary and candidacy-first framing
-- States that no animal cell therapy is FDA-approved yet (wording to be confirmed by Dr. Lynch / counsel)
+- States that the stem cell treatment the hospital offers is not FDA-approved (Dr. Lynch / counsel to confirm this is correct for the system in use)
 
 ## To confirm before launch
 Booking link, whether PRP stays, explainer video, hero photo approval (AI-generated in Higgsfield). Rating (4.8, 148 reviews), hours and map come from the Google listing as of Dec 23, 2026. The hours are the regular weekly hours, not the Christmas week ones; confirm them with the hospital.

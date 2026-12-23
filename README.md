@@ -7,9 +7,9 @@ Open `index.html` in a browser. It's a single self-contained file (fonts load fr
 ## What's in the page
 - Local, search-led headline and question-style headings; 10-question FAQ; towns served
 - Booking and call CTAs throughout, a 30-second mobility self-check, step-by-step care path, estimate / insurance / CareCredit section (no prices on the page, per Dr. Lynch)
-- Animated explainer video placeholder (~90 s, no on-camera doctor)
+- Animated explainer video (1:14, no on-camera doctor), YouTube `b5RDPRlrFF4`. A cover picture loads first; the YouTube player loads on click. **The video must be Public or Unlisted to play here, and Public at launch so Google can index it.**
 - Referring-vet band
-- JSON-LD: `VeterinaryCare`, `FAQPage`, `BreadcrumbList` (add `VideoObject` once the video exists)
+- JSON-LD: `VeterinaryCare`, `FAQPage`, `BreadcrumbList`, `VideoObject` (check `uploadDate` against the date the video goes public)
 
 ## SEO notes for the live build
 - **Remove `noindex` from the live page.** The current WordPress page has `<meta name="robots" content="noindex">`, so Google doesn't list it. (This prototype file keeps `noindex` on purpose, because it is a review copy.)
@@ -25,7 +25,7 @@ Open `index.html` in a browser. It's a single self-contained file (fonts load fr
 - States that the stem cell treatment the hospital offers is not FDA-approved (Dr. Lynch / counsel to confirm this is correct for the system in use)
 
 ## To confirm before launch
-Booking link, whether PRP stays, explainer video, hero photo approval (AI-generated in Higgsfield). Rating (4.8, 148 reviews), hours and map come from the Google listing as of Dec 23, 2026. The hours are the regular weekly hours, not the Christmas week ones; confirm them with the hospital.
+Booking link, whether PRP stays, hero photo approval (AI-generated in Higgsfield). Rating (4.8, 148 reviews), hours and map come from the Google listing as of Dec 23, 2026. The hours are the regular weekly hours, not the Christmas week ones; confirm them with the hospital.
 
 ## Booking page (`book.html`)
 Mobility consultation request form, linked from every "Book" button. Deliberately free of "stem cell" / "PRP" wording. It is not cleared for Google Ads: it mentions regenerative care and links back to the stem cell page, and Google restricts ads for cell therapies, PRP and similar regenerative medicine.
